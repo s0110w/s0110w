@@ -1,25 +1,27 @@
-## Hi there 👋
+## s0110w
 
-## 😎<about me
-I'm a Web engineer.
-I like tenpura🍤.
+Web SaaS系の企業でエンジニアしています。  
+業務でクローラー開発も。  
+趣味で Haskell と Go をちょっぴり。
 
-## 🫶Tech Stack
-- FrontEnd: React, TypeScript, Material UI
-- BackEnd: Python, Flask,(Go)
-- Tools: Docker
+### Tech Stack
 
-<!--
-**s0110w/s0110w** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Frontend**
 
-Here are some ideas to get you started:
+![TypeScript](https://img.shields.io/badge/TypeScript-1F2328?style=flat-square&logo=typescript&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1F2328?style=flat-square&logo=javascript&logoColor=white) ![React](https://img.shields.io/badge/React-1F2328?style=flat-square&logo=react&logoColor=white) ![React Router](https://img.shields.io/badge/React%20Router-1F2328?style=flat-square&logo=reactrouter&logoColor=white) ![Jotai](https://img.shields.io/badge/Jotai-1F2328?style=flat-square) ![Zustand](https://img.shields.io/badge/Zustand-1F2328?style=flat-square) ![Axios](https://img.shields.io/badge/Axios-1F2328?style=flat-square&logo=axios&logoColor=white) ![MUI](https://img.shields.io/badge/MUI-1F2328?style=flat-square&logo=mui&logoColor=white)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Backend**
+
+![Python](https://img.shields.io/badge/Python-1F2328?style=flat-square&logo=python&logoColor=white) ![Flask](https://img.shields.io/badge/Flask-1F2328?style=flat-square&logo=flask&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-1F2328?style=flat-square&logo=fastapi&logoColor=white) ![Pydantic](https://img.shields.io/badge/Pydantic-1F2328?style=flat-square&logo=pydantic&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-1F2328?style=flat-square&logo=javascript&logoColor=white) ![Express](https://img.shields.io/badge/Express-1F2328?style=flat-square&logo=express&logoColor=white)
+
+**Infrastructure / Database**
+
+![AWS](https://img.shields.io/badge/AWS-1F2328?style=flat-square&logo=amazonwebservices&logoColor=white) ![DynamoDB](https://img.shields.io/badge/DynamoDB-1F2328?style=flat-square&logo=amazondynamodb&logoColor=white)
+
+**Other**
+
+![Web Crawler](https://img.shields.io/badge/Web%20Crawler-1F2328?style=flat-square) ![Haskell](https://img.shields.io/badge/Haskell-1F2328?style=flat-square&logo=haskell&logoColor=white) ![Go](https://img.shields.io/badge/Go-1F2328?style=flat-square&logo=go&logoColor=white)
+
+---
+
+![s0110w's GitHub stats](https://github-readme-stats.vercel.app/api?username=s0110w&show_icons=true&hide_border=true&theme=graywhite&hide_title=true)
