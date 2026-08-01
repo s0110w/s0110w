@@ -21,7 +21,3 @@ Web SaaS系の企業でエンジニアしています。
 **Other**
 
 ![Web Crawler](https://img.shields.io/badge/Web%20Crawler-1F2328?style=flat-square) ![Haskell](https://img.shields.io/badge/Haskell-1F2328?style=flat-square&logo=haskell&logoColor=white) ![Go](https://img.shields.io/badge/Go-1F2328?style=flat-square&logo=go&logoColor=white)
-
----
-
-![s0110w's GitHub stats](https://github-readme-stats.vercel.app/api?username=s0110w&show_icons=true&hide_border=true&theme=graywhite&hide_title=true)
