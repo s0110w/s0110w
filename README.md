@@ -1,6 +1,6 @@
 ## s0110w
 
-趣味で Haskell と Go をちょっぴり。
+趣味で Haskell や群論を勉強中。
 
 ### Career
 
