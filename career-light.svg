@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="198" viewBox="0 0 340 198" font-family="-apple-system, 'Segoe UI', 'Hiragino Sans', 'Noto Sans JP', sans-serif">
+  <style>
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-out infinite }
+    @keyframes pulse { from { opacity: .5; transform: scale(1) } to { opacity: 0; transform: scale(2.2) } }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation: none; opacity: 0 } }
+  </style>
+  <path d="M18 18V117" stroke="#d1d9e0" stroke-width="2"/>
+  <circle class="pulse" cx="18" cy="18" r="7" fill="#0969da"/>
+  <circle cx="18" cy="18" r="7" fill="#0969da"/>
+  <text x="44" y="24" font-size="18" font-weight="600" fill="#1f2328">ソリューションアーキテクト</text>
+  <text x="44" y="48" font-size="14" fill="#0969da">現在</text>
+  <rect x="44" y="62" width="92" height="26" rx="13" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="90" y="80" font-size="14" text-anchor="middle" fill="#1f2328">データ設計</text>
+  <rect x="144" y="62" width="76" height="26" rx="13" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="182" y="80" font-size="14" text-anchor="middle" fill="#1f2328">SysOps</text>
+  <rect x="228" y="62" width="84" height="26" rx="13" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="270" y="80" font-size="14" text-anchor="middle" fill="#1f2328">DataOps</text>
+
+  <circle cx="18" cy="124" r="7" fill="none" stroke="#59636e" stroke-width="2"/>
+  <text x="44" y="130" font-size="18" font-weight="600" fill="#1f2328">Webエンジニア</text>
+  <text x="44" y="154" font-size="14" fill="#59636e">以前</text>
+  <rect x="44" y="168" width="94" height="26" rx="13" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="91" y="186" font-size="14" text-anchor="middle" fill="#1f2328">Web SaaS</text>
+  <rect x="146" y="168" width="120" height="26" rx="13" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="206" y="186" font-size="14" text-anchor="middle" fill="#1f2328">クローラー開発</text>
+</svg>
